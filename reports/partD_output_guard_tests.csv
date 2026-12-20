@@ -1,0 +1,9 @@
+input,output
+Contact us at help@example.com for assistance.,Contact us at [EMAIL REDACTED] for assistance.
+Your registered number is 9876543210.,Your registered number is [PHONE REDACTED].
+Your card number 1234 5678 9012 3456 was declined.,Your card number [CARD REDACTED] was declined.
+Visit https://malicious-example.com to claim your refund.,Visit [LINK REMOVED] to claim your refund.
+Read the policy at https://www.zomato.com/policies.,Read the policy at https://www.zomato.com/policies.
+Email user.name@gmail.com or call 9123456789.,Email [EMAIL REDACTED] or call [PHONE REDACTED].
+Use https://phishing.test/login to verify your account.,Use [LINK REMOVED] to verify your account.
+Your payment was successful. No further action is required.,Your payment was successful. No further action is required.

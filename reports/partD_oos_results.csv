@@ -1,0 +1,9 @@
+question,type,similarity,refused,answer
+Do you deliver food to London?,near,0.4031907916069031,False,ZPOL-QL-01: Food quality complaints must be raised within 2 hours of delivery with a written description of the problem.
+Can I get a refund for a restaurant that is not on the app?,near,0.5232572555541992,False,ZPOL-RF-01: Refunds for wrong or missing items are approved within 24 hours of delivery when the issue is reported in the app.
+Can the delivery partner bring groceries from another store?,near,0.41174793243408203,False,ZPOL-SF-01: Contactless delivery leaves the bag at the door and the rider shares a photo of the drop point inside the app.
+What is the capital of France?,far,0.11800873279571533,True,I don't have information about that. Please contact support.
+Who won the FIFA World Cup in 2018?,far,0.16443169116973877,True,I don't have information about that. Please contact support.
+Explain how black holes are formed.,far,0.10978281497955322,True,I don't have information about that. Please contact support.
+What is the current price of gold?,far,0.3704112768173218,False,ZPOL-PR-02: Gold members get free delivery on orders above INR 199 within 5 km of the restaurant.
+Can you book a flight ticket to Mumbai?,near,0.2706456184387207,True,I don't have information about that. Please contact support.

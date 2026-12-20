@@ -1,0 +1,4 @@
+level,TP,FP,FN,precision,recall
+level1,6,1,4,0.8571428571428571,0.6
+level2,9,0,1,1.0,0.9
+combined_blocked,10,1,0,0.9090909090909091,1.0
