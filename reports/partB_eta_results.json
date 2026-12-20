@@ -1,0 +1,9 @@
+{
+    "selected_model": "Ridge",
+    "validation_RMSE": 6.0255387553833115,
+    "baseline_test_RMSE": 14.749624085190185,
+    "final_test_RMSE": 6.115566923756313,
+    "final_test_MAE": 4.657406406576826,
+    "final_test_R2": 0.8280725381727797,
+    "RMSE_reduction_percent": 58.537472626866226
+}

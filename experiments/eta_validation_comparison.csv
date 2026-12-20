@@ -1,0 +1,4 @@
+model,validation_RMSE
+LinearRegression,6.026027084215816
+Ridge,6.0255387553833115
+RandomForest,6.294901568121869
