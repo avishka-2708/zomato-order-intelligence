@@ -1,0 +1,13 @@
+{
+    "selected_model": "LogisticRegression",
+    "selected_threshold": 0.6617531142033724,
+    "test_PR_AUC": 0.24515875089801165,
+    "test_precision": 0.20052083333333334,
+    "test_recall": 0.49044585987261147,
+    "test_F1": 0.2846580406654344,
+    "TN": 1928,
+    "FP": 307,
+    "FN": 80,
+    "TP": 77,
+    "test_business_cost_INR": 14205
+}
